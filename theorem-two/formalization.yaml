@@ -1,0 +1,59 @@
+version: v0.4
+project:
+  name: Gaussian and rare-mark Skellam limits for strict Ising phase odds
+  description: >-
+    The exact finite-torus strict Gibbs log odds under independent site marks
+    have a Gaussian limit at positive critical scale and, after division by
+    the native domino coefficient, a Skellam limit in the rare-mark regime.
+  authors:
+  - name: Mark Gladden
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv: [math.PR, math.MP]
+  msc2020: [60F05, 82B20]
+sources:
+- type: paper
+  title: Conditional thermal phase odds in a compensated Ising model
+  authors:
+  - name: Mark Gladden
+  id: sha256:361a545753ae0f5fe1376f55b298af9a3b1962a294219308fd6c57f28a697c77
+  location: C183 Pass B2, Theorem 2, §5 p. 4, Eqs. (27)–(30)
+  relationship: formalizes
+  note: The two limits use the actual strict partition sums of the same periodic-square model.
+- type: paper
+  title: Cluster expansions & correlation functions
+  authors:
+  - name: Daniel Ueltschi
+  id: https://doi.org/10.17323/1609-4514-2004-4-2-511-522
+  relationship: background
+  note: The absolute cluster and rooted-correlation estimates give background for the short-contour argument.
+status:
+  scope: >-
+    Both statements concern the original homogeneous independent mark prior on the periodic square,
+    with zero magnetization excluded from the strict sectors. The Gaussian branch allows varying
+    bias, and the rare branch takes the plus-mark probability to zero.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    framework: AbPh review and Lean formalization
+    tool_setup: Lean 4.36.0, pinned Mathlib and Lean Lake Comparator
+  notes: Mark Gladden directed the research. AI contributed to scientific development, drafting, review and Lean formalization.
+review:
+  status: agent-reviewed
+  notes: The proof library uses the named native unconditional endpoints documented in manuscript §10.
+alignment:
+  statements:
+  - source: C183 Pass B2, Theorem 2 Gaussian branch, §5 p. 4, Eqs. (27)–(28)
+    lean: C183BiasTriangularReview.native_varying_bias_strict_gibbs_gaussian
+    module: SolutionThm2
+    status: proved
+  - source: C183 Pass B2, Theorem 2 rare-mark branch, §5 p. 4, Eqs. (29)–(30)
+    lean: C183RareStrictReview.native_strict_rare_gibbs_skellam
+    module: SolutionThm2
+    status: proved

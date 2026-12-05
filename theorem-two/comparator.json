@@ -1,0 +1,15 @@
+{
+  "challenge_module": "ChallengeThm2",
+  "solution_module": "SolutionThm2",
+  "theorem_names": [
+    "C183BiasTriangularReview.native_varying_bias_strict_gibbs_gaussian",
+    "C183RareStrictReview.native_strict_rare_gibbs_skellam"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,34 @@
+name = "c183_theorem2"
+defaultTargets = ["SolutionThm2"]
+moreLeanArgs = ["-j2","-M8192","-D","Elab.async=false"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "C183Theorem2Native"
+srcDir = "src"
+moreLeanArgs = ["-DwarningAsError=true"]
+roots = ["C183Aniso.Cost", "C183Bias.Current", "C183Bias.Product", "C183BiasLimit.CurrentBlocks", "C183BiasLimit.FixedBias", "C183BiasLong.LongMass", "C183BiasLong.Pressure", "C183BiasLong.Translate", "C183BiasStrict.Transfer", "C183BiasStrict.Window", "C183BiasThermal.Reflection", "C183BiasThermal.Remainder", "C183BiasTriangular.Block", "C183BiasTriangular.Strict", "C183Blocks.Approximation", "C183Blocks.BlockCharacteristic", "C183Blocks.CurrentLimit", "C183Blocks.Geometry", "C183Blocks.ProductLaw", "C183Blocks.Seam", "C183Coeff.Atoms", "C183Coeff.Connected", "C183Coeff.Factorial", "C183Cold.Classified", "C183Cold.Cuts", "C183Cold.Lines", "C183Cold.LocalAtoms", "C183Cold.MinorTail", "C183Cold.QuantumRemainder", "C183Cold.Spatial", "C183Cold.StrictTail", "C183Cold.Support", "C183Cold.SupportSum", "C183Cold.ThermalSupport", "C183Color.Activity", "C183Color.Core", "C183Color.Family", "C183Color.Partition", "C183Color.Screen", "C183Color.Symmetry", "C183Compat.Colored", "C183Compat.Components", "C183Compat.Families", "C183Compat.Rooted", "C183Dipole.Dipole", "C183Dipole.Domino", "C183Dipole.Gibbs", "C183Dipole.LowEnergy", "C183Dipole.OrbitLaw", "C183Exp.Analytic", "C183Exp.Anchor", "C183Exp.Center", "C183Exp.Pointed", "C183Exp.Recurrence", "C183Fair.Character", "C183Fair.Moments", "C183Fair.Plaquette", "C183Fair.Scale", "C183First.Boundary", "C183First.Coefficient", "C183First.Forward", "C183First.High", "C183First.Tail", "C183Gradient.Bernoulli", "C183Gradient.Exceptional", "C183Gradient.Fourier", "C183Gradient.Influence", "C183Gradient.Inverse", "C183Gradient.LogBound", "C183Local.Distance", "C183Local.Mass", "C183Local.Oscillation", "C183Local.Site", "C183Local.Telescope", "C183LogLaw.Clusters", "C183LogLaw.Full", "C183LogLaw.Growth", "C183LogLaw.Remainder", "C183LogLaw.Transfer", "C183Mixed.Area", "C183Mixed.Geometry", "C183Mixed.Growth", "C183Mixed.Partition", "C183Mixed.Sectors", "C183Mixed.Tail", "C183Penrose.Cancellation", "C183Penrose.Certification", "C183Penrose.Intervals", "C183Phase.Compare", "C183Phase.Regime", "C183Phase.Sectors", "C183Phase.Stable", "C183Rare.Block", "C183Rare.Limit", "C183Rare.Native", "C183RareStrict.Bound", "C183RareStrict.Limit", "C183RareStrict.Local", "C183RareStrict.Rates", "C183RareStrict.Selection", "C183RareStrict.Spectrum", "C183Reach.Geometry", "C183Reach.Graphs", "C183Reach.Partners", "C183Reach.Reserve", "C183Rooted.LeafSum", "C183Rooted.Native", "C183Rooted.Orientation", "C183Rooted.Reach", "C183Rooted.TreeBound", "C183Screened.Fold", "C183Screened.Law", "C183Screened.Screen", "C183Screened.Support", "C183Skeleton.Deletion", "C183Skeleton.Dominance", "C183Skeleton.Geometry", "C183Skeleton.Traversal", "C183Walls.Components", "C183Walls.EmptyTail", "C183Walls.Pocket", "LeanPool.C183Review.Dipole", "LeanPool.C183Review.OrbitTag"]
+
+[[lean_lib]]
+name = "C183Theorem2Model"
+srcDir = "src"
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "SolutionThm2"
+srcDir = "src"
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "ChallengeThm2"
+srcDir = "src"
+
+[[lean_lib]]
+name = "AuditThm2"
+srcDir = "src"
+moreLeanArgs = ["-DwarningAsError=true"]

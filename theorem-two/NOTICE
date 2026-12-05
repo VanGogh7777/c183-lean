@@ -1,0 +1,8 @@
+C183 Pass B2 manuscript and Theorem 2 Lean formalization
+Copyright 2026 Mark Gladden
+
+The adopted C183 Pass B2 manuscript PDF and the AbPh-owned Lean code in this package
+are available under the Apache License, Version 2.0.
+Mark Gladden (VanGogh7777) directs the AbPh research and serves as responsible maintainer.
+AI systems contributed to the mathematical development, Lean proofs, and proof packaging.
+Original source notices remain in the preserved proof files.
