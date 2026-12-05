@@ -1,0 +1,6 @@
+module
+import Solution
+
+#print axioms C183OddsResidualReview.actual_conditioned_strict_odds_gaussian
+#print axioms C183OddsResidual.actual_conditional_strict_odds_residual_gaussian_mean
+#print axioms C183OddsResidual.strictTest_same_data
