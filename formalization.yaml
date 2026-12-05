@@ -1,0 +1,75 @@
+version: v0.4
+project:
+  name: Conditional Gaussian strict Ising log-odds residual
+  description: On the physical compensated finite Ising square in the specified joint cold, local-bias
+    and critical-scale regime, the exact posterior on the entire field magnitude array has a conditional
+    Gaussian residual limit in the prior mean absolute discrepancy of each fixed bounded continuous test.
+  authors: &id001
+  - name: Mark Gladden
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.PR
+  - math.MP
+  msc2020:
+  - 60F05
+  - 82B20
+sources:
+- type: paper
+  title: Conditional thermal phase odds in a compensated Ising model
+  authors: *id001
+  id: sha256:361a545753ae0f5fe1376f55b298af9a3b1962a294219308fd6c57f28a697c77
+  location: C183 Pass B2, Theorem 1 Eq. (14) p. 2; §§6.1–6.3 pp. 5–6.
+  relationship: formalizes
+  note: The manuscript states the strict Gibbs log-odds conditional Gaussian limit for fixed bounded continuous
+    tests in prior mean over the full magnitude observation.
+- type: paper
+  title: Features of a spin glass in the random field Ising model
+  authors:
+  - Sourav Chatterjee
+  id: https://arxiv.org/html/2307.07634v3#S2.SS3
+  relationship: background
+  note: The cited Eq. (2.1), Theorem 2.3 and Eq. (2.6) treat a distinct mean-magnetization comparison;
+    the manuscript gives the exact limits of overlap.
+- type: paper
+  title: Cluster expansions & correlation functions
+  authors:
+  - name: Daniel Ueltschi
+  id: https://doi.org/10.17323/1609-4514-2004-4-2-511-522
+  relationship: background
+  note: Reference [5], Theorem 1, gives the conventional absolute cluster and rooted-correlation estimates
+    used in the manuscript's contour analysis.
+automation:
+  methods:
+  - method: agent
+    framework: AbPh review and Lean formalization
+    tool_setup: Lean 4.36.0 and pinned Mathlib, with warning-strict proof replay and separate Challenge/Solution
+      Comparator checks.
+  notes: Mark Gladden directed the research and AI contributed to scientific development, drafting, review
+    and Lean formalization.
+review:
+  status: agent-reviewed
+  notes: Exact manuscript and native type readback. Stock and independently exported canonical-layout
+    Lean and NanoDa accepted the locally validated compiler inputs.
+status:
+  scope: Side-indexed actual strict Gibbs odds, full magnitude fiber, Gaussian residual weak testing in
+    prior mean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+fidelity:
+  divergences: The selected theorem concerns the conditional Gaussian residual under fixed bounded continuous
+    tests in prior mean.
+alignment:
+  namespace: C183OddsResidualReview
+  statements:
+  - source: Theorem 1 Eq. (14) p. 2; Sections 6.1–6.3 pp. 5–6.
+    lean: C183OddsResidualReview.actual_conditioned_strict_odds_gaussian
+    module: Solution
+    status: proved

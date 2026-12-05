@@ -1,0 +1,25 @@
+name = "c183_conditioned_gibbs_venue"
+defaultTargets = ["Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "ConditionedGibbsNative"
+srcDir = "src"
+roots = ["C183Gradient.Fourier", "C183Gradient.Inverse", "C183Gradient.LogBound", "C183Gradient.Influence", "C183Gradient.Bernoulli", "C183Gradient.Exceptional", "LeanPool.C183Review.OrbitTag", "C183Bias.Product", "LeanPool.C183Review.Dipole", "C183Dipole.Dipole", "C183Dipole.Domino", "C183Dipole.OrbitLaw", "C183Dipole.Gibbs", "C183Cold.Cuts", "C183Cold.Spatial", "C183Walls.Pocket", "C183Cold.Lines", "C183Cold.Support", "C183Walls.Components", "C183Cold.StrictTail", "C183Walls.EmptyTail", "C183Skeleton.Traversal", "C183Skeleton.Geometry", "C183Skeleton.Deletion", "C183Skeleton.Dominance", "C183Aniso.Cost", "C183Color.Core", "C183Color.Activity", "C183Color.Partition", "C183Color.Family", "C183Color.Symmetry", "C183Compat.Components", "C183Compat.Families", "C183Compat.Rooted", "C183Reach.Geometry", "C183Compat.Colored", "C183Reach.Partners", "C183Color.Screen", "C183Reach.Reserve", "C183Reach.Graphs", "C183Coeff.Atoms", "C183Coeff.Factorial", "C183Coeff.Connected", "C183Penrose.Intervals", "C183Penrose.Cancellation", "C183Penrose.Certification", "C183Rooted.Orientation", "C183Rooted.LeafSum", "C183Rooted.TreeBound", "C183Rooted.Native", "C183Rooted.Reach", "C183Exp.Pointed", "C183Exp.Recurrence", "C183Exp.Analytic", "C183Exp.Anchor", "C183Exp.Center", "C183Local.Mass", "C183Local.Telescope", "C183Local.Oscillation", "C183Local.Site", "C183Local.Distance", "C183Screened.Fold", "C183Screened.Law", "C183Screened.Screen", "C183Screened.Support", "C183Mixed.Partition", "C183Mixed.Tail", "C183Mixed.Geometry", "C183Mixed.Area", "C183Mixed.Sectors", "C183Mixed.Growth", "C183Phase.Sectors", "C183Phase.Compare", "C183Phase.Stable", "C183Phase.Regime", "C183LogLaw.Full", "C183LogLaw.Clusters", "C183LogLaw.Remainder", "C183Dipole.LowEnergy", "C183Cold.MinorTail", "C183Cold.QuantumRemainder", "C183Cold.ThermalSupport", "C183Cold.LocalAtoms", "C183Cold.SupportSum", "C183Cold.Classified", "C183First.Forward", "C183First.Boundary", "C183First.Coefficient", "C183First.High", "C183First.Tail", "C183Fair.Character", "C183Fair.Plaquette", "C183Bias.Current", "C183Fair.Moments", "C183Blocks.Geometry", "C183Blocks.ProductLaw", "C183Blocks.Seam", "C183Blocks.BlockCharacteristic", "C183Blocks.Approximation", "C183Blocks.CurrentLimit", "C183BiasLimit.CurrentBlocks", "C183BiasLimit.FixedBias", "C183BiasThermal.Reflection", "C183LogLaw.Transfer", "C183LogLaw.Growth", "C183Fair.Scale", "C183BiasThermal.Remainder", "C183RareStrict.Local", "C183RareStrict.Selection", "C183RareStrict.Spectrum", "C183RareStrict.Bound", "C183BiasLong.Translate", "C183BiasLong.Pressure", "C183BiasLong.LongMass", "C183BiasStrict.Transfer", "C183BiasStrict.Window", "C183RareStrict.Rates", "C183BiasTriangular.Strict", "C183Unsigned.Decode", "C183Posterior.Actual", "C183Posterior.Exponential", "C183Inference.RowLaw", "C183Inference.RowMoment", "C183Inference.PosteriorVariance", "C183LocalBias.TiltLaw", "C183Inference.Concentration", "C183LocalBias.Variance", "C183Centered.CodeLaw", "C183Centered.Characteristic", "C183Centered.Limit", "C183OddsResidual.Thermal", "C183OddsResidual.Fiber", "C183OddsResidual.Limit"]
+
+[[lean_lib]]
+name = "Challenge"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Solution"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Audit"
+srcDir = "src"
